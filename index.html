@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nupur Rana | AI/ML, Generative AI and Data Analytics</title>
+<meta name="description" content="Portfolio of Nupur Rana: B.Tech AI and Data Science (2022 to 2026), with machine learning, generative AI and data analytics projects.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#home">Nupur Rana</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#certifications">Certificates</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+  <section id="home" class="hero">
+    <div class="detect"><span>person: AI/ML engineer</span><h1>Nupur Rana</h1></div>
+    <p class="lead">I prepare data, build machine learning models and turn them into small working apps. Open to AI/ML, Generative AI, Data Analyst and BI roles.</p>
+    <p><a class="btn" href="#projects">See my projects</a> <a class="btn alt" href="#contact">Contact me</a>
+    <!-- Resume: put resume.pdf in assets/ and remove these comment marks
+    <a class="btn alt" href="assets/resume.pdf" download>Download resume</a> -->
+    </p>
+  </section>
+  <section id="about"><h2>About me</h2>
+    <p>I am an Artificial Intelligence and Data Science graduate (2022 to 2026 batch). During a 6-month AI/ML internship I worked on datasets for YOLO models, Python scripts for JSON files, and regression and classification projects.</p></section>
+  <section id="skills"><h2>Technical skills</h2><dl><div><dt>Programming and data</dt><dd>Python, Pandas, NumPy, Matplotlib, SQL, Excel, Snowflake, Tableau (coursework)</dd></div><div><dt>Business intelligence</dt><dd>Power BI, DAX, Power Query, data modelling, data storytelling</dd></div><div><dt>Machine learning</dt><dd>Scikit-learn, XGBoost, Linear and Logistic Regression, classification, YOLO pipeline</dd></div><div><dt>Generative AI</dt><dd>Gemini API, LangChain, Ollama, prompt engineering, Stable Diffusion XL, Diffusers, PyTorch</dd></div><div><dt>Apps and web</dt><dd>Streamlit, FastAPI, HTML, CSS, basic Django, Google Colab, GitHub</dd></div></dl></section>
+  <section id="projects"><h2>Projects</h2>
+    <div class="filters"><button data-filter="all" aria-pressed="true">All</button><button data-filter="ml" aria-pressed="false">AI/ML</button><button data-filter="genai" aria-pressed="false">Generative AI</button><button data-filter="data" aria-pressed="false">Data Analytics</button></div>
+    <div class="grid">
+      <article class="card" data-cat="genai">
+        <p class="tag">Generative AI</p>
+        <h3>AI Image Generation Bot</h3>
+        <p><strong>Problem:</strong> Turning a written idea into an image needs a usable interface around the model.</p>
+        <p><strong>Objective:</strong> Generate images from text prompts with Stable Diffusion XL.</p>
+        <ul><li>Positive and negative prompts</li><li>Chat-style interface with image download</li><li>GPU inference on Google Colab, API through ngrok</li></ul>
+        <p class="tech">Python, PyTorch, Hugging Face Diffusers, FastAPI, Streamlit</p>
+        <a href="https://github.com/NupurRana05/AI_Image_Gen_bot" target="_blank" rel="noopener">View AI Image Generation Bot on GitHub</a>
+      </article>
+      <article class="card" data-cat="ml">
+        <p class="tag">AI/ML</p>
+        <h3>Language Detection NLP</h3>
+        <p><strong>Problem:</strong> Software often needs to know a text's language before processing it.</p>
+        <p><strong>Objective:</strong> Predict which of 20 supported languages a text is written in.</p>
+        <ul><li>TF-IDF character n-gram features</li><li>Logistic Regression classifier</li><li>Streamlit app with empty-input warning</li></ul>
+        <p class="tech">Python, Scikit-learn, NLP, Streamlit</p>
+        <a href="https://github.com/NupurRana05/Model_Language_detection" target="_blank" rel="noopener">View Language Detection NLP on GitHub</a>
+      </article>
+      <article class="card" data-cat="data">
+        <p class="tag">Data Analytics</p>
+        <h3>Delhi PM2.5 Air Quality Analysis</h3>
+        <p><strong>Problem:</strong> Delhi's air pollution changes across days, months and years.</p>
+        <p><strong>Objective:</strong> Find historical PM2.5 trends from 2015 to 2026.</p>
+        <ul><li>Daily, monthly and yearly trends</li><li>Data quality checks</li><li>Visual analysis in a notebook</li></ul>
+        <p class="tech">Python, Jupyter Notebook, data visualization</p>
+        <a href="https://github.com/NupurRana05/Delhi_Polluction" target="_blank" rel="noopener">View Delhi PM2.5 Air Quality Analysis on GitHub</a>
+      </article>
+      <article class="card" data-cat="ml">
+        <p class="tag">AI/ML</p>
+        <h3>Voice to Text</h3>
+        <p><strong>Problem:</strong> Typing is not always the easiest way to enter text.</p>
+        <p><strong>Objective:</strong> Convert speech from a microphone into written text (beginner project).</p>
+        <ul><li>Live microphone input</li><li>Recognised speech shown on screen</li></ul>
+        <p class="tech">Python, SpeechRecognition, PyAudio</p>
+        <a href="https://github.com/NupurRana05/Voice_to_text_basic_project" target="_blank" rel="noopener">View Voice to Text on GitHub</a>
+      </article>
+      <article class="card" data-cat="ml">
+        <p class="tag">AI/ML, team major project</p>
+        <h3>DigitalRaksha: Fake Content Detection</h3>
+        <p><strong>Problem:</strong> Phishing links and deepfake media make online content hard to trust.</p>
+        <p><strong>Objective:</strong> Detect phishing URLs and deepfake media on one platform.</p>
+        <ul><li>My part, with Mansi Sharma: phishing URL detection</li><li>XGBoost model, feature engineering and rule-based checks</li><li>Streamlit integration and URL validation</li><li>Deepfake detection was built by teammates</li></ul>
+        <p class="tech">XGBoost, Streamlit, machine learning</p>
+      </article>
+      <article class="card" data-cat="genai">
+        <p class="tag">Generative AI</p>
+        <h3>AI Job Description Summarizer</h3>
+        <p><strong>Problem:</strong> Reading each job description and writing prompts by hand takes time.</p>
+        <p><strong>Objective:</strong> Analyse a job description automatically.</p>
+        <ul><li>Extracts role, skills, experience and tools</li><li>Fresher suitability and salary information</li><li>Resume tips and ATS keywords</li></ul>
+        <p class="tech">Python, Streamlit, Gemini API, prompt engineering, dotenv</p>
+      </article>
+      <article class="card" data-cat="genai">
+        <p class="tag">Generative AI</p>
+        <h3>Real-time AI News Assistant</h3>
+        <p><strong>Problem:</strong> Following live news means reading many long articles.</p>
+        <p><strong>Objective:</strong> Fetch live news and summarise it with a local LLM.</p>
+        <ul><li>Live news retrieval</li><li>Local summaries through Ollama</li><li>Streamlit interface</li></ul>
+        <p class="tech">Ollama, LangChain, SerpAPI, Streamlit</p>
+      </article>
+      <article class="card" data-cat="ml">
+        <p class="tag">AI/ML</p>
+        <h3>Car Price Prediction</h3>
+        <p><strong>Problem:</strong> Estimating a car's price by hand is difficult.</p>
+        <p><strong>Objective:</strong> Predict car prices with linear regression.</p>
+        <ul><li>Data cleaning and feature engineering</li><li>ColumnTransformer pipeline</li><li>Model saved with Pickle and deployed with Streamlit</li></ul>
+        <p class="tech">Python, Pandas, NumPy, scikit-learn, Streamlit</p>
+      </article>
+      <article class="card" data-cat="data">
+        <p class="tag">Data Analytics</p>
+        <h3>Insurance Data Dashboard</h3>
+        <p><strong>Problem:</strong> Raw insurance data is hard to read for business decisions.</p>
+        <p><strong>Objective:</strong> Build an end-to-end dashboard from SQL data.</p>
+        <ul><li>Power Query transformation and profiling</li><li>Custom columns for key metrics</li><li>Published to Power BI Service</li></ul>
+        <p class="tech">Power BI, SQL, Power Query</p>
+      </article>
+      <article class="card" data-cat="data">
+        <p class="tag">Data Analytics</p>
+        <h3>UPI Transaction Dashboard</h3>
+        <p><strong>Problem:</strong> Digital payment trends are hard to see in raw records.</p>
+        <p><strong>Objective:</strong> Explore UPI transaction patterns interactively.</p>
+        <ul><li>KPI cards, matrix and ribbon charts</li><li>Slicers for exploration</li><li>Data cleaning and profiling</li></ul>
+        <p class="tech">Power BI, DAX</p>
+      </article>
+      <article class="card" data-cat="data">
+        <p class="tag">Data Analytics</p>
+        <h3>Spotify Songs Dashboard</h3>
+        <p><strong>Problem:</strong> Song chart data does not show listener trends at a glance.</p>
+        <p><strong>Objective:</strong> Analyse global top songs and artists.</p>
+        <ul><li>Top artists by popularity</li><li>Song duration and explicit content comparison</li><li>Singles compared with albums</li></ul>
+        <p class="tech">Power BI, DAX, data modelling</p>
+      </article>
+      <article class="card" data-cat="data">
+        <p class="tag">Data Analytics</p>
+        <h3>Amazon Diwali Sales Analysis</h3>
+        <p><strong>Problem:</strong> Festive sales data needs cleaning before it can guide decisions.</p>
+        <p><strong>Objective:</strong> Understand customer behaviour, sales trends and product performance.</p>
+        <ul><li>Data cleaning and exploratory analysis</li><li>Sales by category, state and payment method</li><li>Customer review and delivery status analysis</li></ul>
+        <p class="tech">Python, Pandas, NumPy, Matplotlib, Seaborn</p>
+        <a href="https://github.com/NupurRana05/Diwali_Amazon_Data_Analysis_2025" target="_blank" rel="noopener">View Amazon Diwali Sales Analysis on GitHub</a>
+      </article>
+      <article class="card" data-cat="data">
+        <p class="tag">Data Analytics</p>
+        <h3>Heart Attack Report Dashboard</h3>
+        <p><strong>Problem:</strong> Patient risk data is hard to compare in raw form.</p>
+        <p><strong>Objective:</strong> Present heart attack risk factors in an interactive report.</p>
+        <ul><li>KPI cards and patient table</li><li>Country slicer</li><li>Pie, ribbon and stacked column charts</li></ul>
+        <p class="tech">Power BI</p>
+        <a href="https://github.com/NupurRana05/Heart_Attack_Dashboard" target="_blank" rel="noopener">View Heart Attack Report Dashboard on GitHub</a>
+      </article>
+    </div></section>
+  <section id="experience"><h2>Internship experience</h2>
+    <h3>AI/ML Intern, bluCursor Infotech Private Limited</h3><p class="tech">February 2025 to July 2025, 6 months, on-site in Indore</p>
+    <ul><li>Collected data from YouTube and Google sources and prepared training and testing datasets for YOLO model development.</li><li>Worked on data classification and dataset preparation.</li><li>Corrected and processed JSON files with Python scripts.</li><li>Researched assigned ML projects and completed practical assignments, including Linear Regression and classification work.</li><li>Learned the YOLO pipeline and gained exposure to how LLMs are used in company projects.</li></ul></section>
+  <section id="education"><h2>Education</h2>
+    <h3>B.Tech, Artificial Intelligence and Data Science</h3><p>Chameli Devi Group of Institutions, Indore<br>Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), October 2022 to March 2026, Grade: 77<br>Languages include English and Hindi</p></section>
+  <section id="certifications"><h2>Certifications and courses</h2><ul><li>Learn HTML and CSS from Beginning to Advanced, Udemy, December 2025, <a href="https://ude.my/UC-dbbed44a-6873-4cd9-bff4-c115bc81ee6c" target="_blank" rel="noopener">view certificate</a></li><li>Data Analysis with Python, Cognitive Class, November 2025</li><li>Deloitte Australia Data Analytics Job Simulation, Forage, July 2025, <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_kZ55xK4zzwDv4Yv5C_1751899469339_completion_certificate.pdf" target="_blank" rel="noopener">view certificate</a></li><li>Generative AI, HCL GUVI, September 2024, <a href="https://www.guvi.in/share-certificate/ntq6uA7D2336119iV8" target="_blank" rel="noopener">view certificate</a></li><li>Complete Data Analyst Bootcamp: From Basics to Advanced, Udemy, <a href="https://ude.my/UC-973c7c48-9563-4989-a027-9c0930baedf9" target="_blank" rel="noopener">view certificate</a></li><li>Business Analytics with Excel, Simplilearn SkillUp</li></ul></section>
+  <section id="contact"><h2>Contact me</h2><p>I would be happy to talk about entry-level roles.</p>
+    <p><a class="btn" href="https://www.linkedin.com/in/nupur-rana-01b0b4254/" target="_blank" rel="noopener">Message me on LinkedIn</a> <a class="btn alt" href="https://github.com/NupurRana05" target="_blank" rel="noopener">View my GitHub</a></p></section>
+</main>
+<footer>Nupur Rana, 2026</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
